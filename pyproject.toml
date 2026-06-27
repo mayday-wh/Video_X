@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-x"
+version = "3.0.0"
+description = "Windows desktop tool for video concatenation, segment clipping, audio/video separation, GIF conversion, audio/video joining, M3U playlist generation, FLAC cover replacement, audio-to-WAV conversion, and media file cleanup."
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Video_X maintainers" },
+]
+keywords = [
+    "ffmpeg",
+    "flac",
+    "gif",
+    "m3u",
+    "mp3",
+    "pyinstaller",
+    "cleanup",
+    "tkinter",
+    "video",
+    "wav",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "tkinterdnd2>=0.4.3",
+]
+
+[project.scripts]
+video-x = "main:main"
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[tool.uv]
+package = true
+
+[tool.setuptools]
+py-modules = ["main"]
